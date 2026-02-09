@@ -1,0 +1,144 @@
+.navbar-brand img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+
+}
+.navbar{
+    background-color: rgba(160, 160, 160, 0.6) !important;
+}
+body{
+    padding-top: 70px;
+}
+.carousel-item img{
+    height: 100vh;
+}
+.memo1{
+font-size: 30px;
+color:greenyellow;
+}
+.carousel-indicators button{
+    width: 20px !important;
+    height: 20px !important;
+    border-radius: 50% !important;
+    background-color: red !important;
+}
+.carousel-caption{
+    background-color: rgba(160, 160, 160, 0.888);
+    border-radius: 5px;
+    margin-bottom: 50px;
+}
+.carousel-caption:hover{
+    background-color: aquamarine;
+
+}
+.memo2 p{
+    font-weight: bold;
+    color: red;
+}
+.memo2 img:hover{
+    transform: skew(5deg);
+    transition: all 0.5 ease;
+}
+.memo3{
+    border-bottom: 5px solid red;
+    padding-bottom: 5px;
+
+}
+.card{
+    overflow: hidden;
+}
+.card img{
+    height: 300px;
+    
+}
+.card img:hover{
+    transform: scale(1.1);
+    transition: all 1s ease;
+}
+.memo5{
+    border-bottom: 5px solid red;
+    padding-bottom: 5px;
+}
+.memo6{
+
+    width: 70%;
+    height: 50vh;
+    background-image: url(../img/networked-communications-systems-are-interconnected-background-v_1532655jpg!w700wp.webp);
+}
+.memo7{
+    margin-top: 50px;
+    margin-right: 480px;
+    width: 90px;
+    height: 40px;
+    border-radius: 7px;
+    background-color: red;
+}
+.memo7:hover{
+    background-color: green;
+}
+.but1{
+    width: 120px;
+    height: 40px;
+    border-radius: 7px;
+    margin: 10px;
+    background-color: greenyellow;
+}
+.but2{
+    width: 120px;
+    height: 40px;
+    border-radius: 7px;
+    margin: 10px;
+    background-color: greenyellow;
+}
+.memo9{
+    border-bottom: 5px solid red;
+    padding-bottom: 5px;
+}
+.service-card {
+  background: aqua;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 10px 10px 3px green;
+  transition: all 0.4s ease;
+  height: 100%;
+  cursor: pointer;
+}
+
+.service-card i {
+  font-size: 40px;
+  color: #0d6efd;
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+}
+
+.service-card h5 {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.service-card p {
+  color: #666;
+  font-size: 15px;
+}
+
+.service-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 10px 10px 3px black ;
+}
+
+.service-card:hover i {
+  transform: scale(1.2) rotate(5deg);
+}
+.memo25{
+    font-size: 15px;
+    animation: move 2s infinite;
+}
+@keyframes move{
+    from{
+        font-size: 15px;
+    }
+    to{
+        font-size: 20px;
+    }
+}
